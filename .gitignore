@@ -1,0 +1,12 @@
+# 构建与运行产生的临时/中间文件
+bin/*.log
+bin/*.pdb
+build.rsp
+obj/
+*.user
+*.suo
+
+# 系统文件夹残留
+desktop.ini
+Thumbs.db
+.DS_Store
