@@ -1,6 +1,7 @@
 # 构建与运行产生的临时/中间文件
 bin/*.log
 bin/*.pdb
+bin/*.exe
 build.rsp
 obj/
 *.user
