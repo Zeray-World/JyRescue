@@ -127,8 +127,10 @@
 
 | 你的系统 | 下载 | 目标 CLR | 大小 |
 |---|---|---|---|
-| **Win7 SP1**（32 / 64 位都行） | [**Release · Win7 版**](../../releases/tag/v1.3-win7) | v2.0.50727 | 73 KB |
-| **Win10 / Win11**（32 / 64 位都行） | [**Release · Win10 版**](../../releases/tag/v1.3-win10) | v4.0.30319 | 64 KB |
+| **Win7 SP1**（32 / 64 位都行） | [**Win7 版 · v1.3-win7**](https://github.com/Zeray-World/JyRescue/releases/tag/v1.3-win7) | v2.0.50727 | 73 KB |
+| **Win10 / Win11**（32 / 64 位都行） | [**Win10 版 · v1.3-win10**](https://github.com/Zeray-World/JyRescue/releases/tag/v1.3-win10) | v4.0.30319 | 64 KB |
+
+每个发布包里就是一个 zip：`JyRescue.exe` + `README.md` + `使用说明.txt`，解压双击即可，不用安装。
 
 两个 exe **都是 32 位 PE32**，跑在 64 位系统上走 WOW64，操作 64 位极域进程实测正常。
 
